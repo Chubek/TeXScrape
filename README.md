@@ -18,6 +18,6 @@ Of course, these programs don't compile, because `tex.p`, the artifact generated
 
 I can be reached via:
 
-- Email: `aurlito@riseup.net`
+- Email: `aurlito@riseup.net`/`mnazemi@mailfa.com` (please CC to both addresses)
 - Discord: `.chubak`
 - Telegram: `@rapturemaster`/`t.me/rapturemaster`
