@@ -94,10 +94,6 @@ vgcore.*
 *.log
 *.tmp
 
-# Agentic AI
-AGENTS.md
-.agents
-
 # TeX/LaTeX ignore
 
 # LaTeX files that are generated during compilation
