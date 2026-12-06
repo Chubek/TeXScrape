@@ -59,6 +59,7 @@ Makefile
 
 # Make
 *.d
+!TeX82/*.d
 *.gcno
 *.gcda
 *.gcov
