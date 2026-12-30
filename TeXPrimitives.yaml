@@ -14,6 +14,12 @@ primitives:
   command_code: 64
   modifier: 0
   source_line: 5964
+  semantics: >-
+    using Charset;
+    using Emit;
+    using Symbols;
+
+
 - name: '-'
   kind: control_symbol
   string_number: 45
